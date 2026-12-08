@@ -5,6 +5,7 @@
 // - no English text uses a name the Hydro glossary replaced (Component, Prefab,
 //   Transform…), matched as a whole word with its case, as in the engine
 //   (docs/plain-words/glossary.json, ADR 0045);
+// - Hydro is the one brand: no text names Deedoo Labs, its former name;
 // - with --release: no text still says TO COMPLETE or À COMPLÉTER.
 //
 // The glossary is read from GLOSSARY (a path or a URL), else from the engine
@@ -87,6 +88,14 @@ export function glossaryProblems(en: Json, glossary: { terms: { en: string; repl
   return problems;
 }
 
+export function brandProblems(messages: Record<string, Json>): string[] {
+  return Object.entries(messages).flatMap(([language, value]) =>
+    texts(value)
+      .filter(([, text]) => /deedoo/i.test(text))
+      .map(([path]) => `${language} ${path}: names Deedoo Labs; Hydro is the one brand`),
+  );
+}
+
 export function releaseProblems(messages: Record<string, Json>): string[] {
   return Object.entries(messages).flatMap(([language, value]) =>
     texts(value)
@@ -113,6 +122,7 @@ async function main() {
     ...shapeProblems(en, fr),
     ...frenchTypographyProblems(fr),
     ...glossaryProblems(en, glossary),
+    ...brandProblems({ en, fr }),
     ...(process.argv.includes("--release") ? releaseProblems({ en, fr }) : []),
   ];
   for (const problem of problems) console.error(problem);

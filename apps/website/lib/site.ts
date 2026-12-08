@@ -2,7 +2,8 @@
 
 export const site = {
   name: "Hydro Engine",
-  publisher: "Deedoo Labs",
+  // Hydro is the developer, the publisher and the copyright holder.
+  copyright: "© 2026 Hydro",
   url: "https://hydroengine.dev",
   email: "hydroengine.dev@gmail.com",
   youtube: "https://www.youtube.com/@HydroEngine",

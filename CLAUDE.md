@@ -1,6 +1,6 @@
 # Hydro Web — standing rules
 
-The official identity of Hydro (brand, publisher, links, tagline, colors) is held by
+The official identity of Hydro (developer, publisher, links, tagline, colors) is held by
 `CLAUDE.md` in the engine repository (github.com/dgadacha/hydro). This site follows it.
 
 ## Plain words, in English and French
@@ -10,6 +10,12 @@ The official identity of Hydro (brand, publisher, links, tagline, colors) is hel
 - Words for people who have never coded. The names of Hydro come from the engine's
   glossary (`docs/plain-words/glossary.json`): a name it replaced is never shown.
 - French typography: a non-breaking space before : ; ? ! and inside « ».
+
+## Hydro, the one brand
+
+Hydro is the developer, the publisher and the copyright holder (© 2026 Hydro). The site
+never names Deedoo Labs, the former name, and `pnpm check` fails if a text does. The legal
+notice also names, as the law asks, the real person or company that publishes the site.
 
 ## Say only what is true
 

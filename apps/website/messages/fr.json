@@ -90,7 +90,7 @@
   },
   "claude": {
     "title": "Développé avec Claude Code",
-    "text": "Chez Deedoo Labs, des humains fixent la vision, prennent les décisions et vérifient chaque étape. Claude Code aide à écrire le code. Chaque changement passe des tests automatiques avant d’être gardé."
+    "text": "Les personnes derrière Hydro fixent la vision, prennent les décisions et vérifient chaque étape. Claude Code aide à écrire le code. Chaque changement passe des tests automatiques avant d’être gardé."
   },
   "roadmap": {
     "title": "Où en est Hydro",
@@ -143,7 +143,7 @@
   },
   "footer": {
     "tagline": "Free. Native. Open Source.",
-    "by": "Hydro Engine par Deedoo Labs",
+    "by": "Hydro Engine",
     "contact": "Contact",
     "follow": "Suivre",
     "about": "À propos",
@@ -157,7 +157,7 @@
       {
         "title": "Éditeur",
         "lines": [
-          "Deedoo Labs, À COMPLÉTER : forme juridique, numéro d’immatriculation et adresse.",
+          "Hydro. À COMPLÉTER : le nom de la personne ou de la société qui publie le site, sa forme juridique, son numéro d’immatriculation et son adresse.",
           "Directeur de la publication : À COMPLÉTER.",
           "Contact : hydroengine.dev@gmail.com"
         ]
@@ -172,7 +172,7 @@
         "title": "Propriété intellectuelle",
         "lines": [
           "Le moteur, l’éditeur et les modèles de projet sont sous licence MIT.",
-          "Le nom et le logo Hydro appartiennent à Deedoo Labs et ne sont pas couverts par cette licence."
+          "Le nom et le logo Hydro ne sont pas couverts par cette licence."
         ]
       }
     ]

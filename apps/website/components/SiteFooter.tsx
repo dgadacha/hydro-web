@@ -63,7 +63,7 @@ export function SiteFooter({ locale, t }: { locale: Locale; t: Dictionary }) {
       </div>
       <div className="border-t border-line">
         <p className="mx-auto max-w-6xl px-5 py-5 text-xs text-ink-soft">
-          © {new Date().getFullYear()} Deedoo Labs. {t.footer.notAffiliated}
+          {site.copyright} · {t.footer.notAffiliated}
         </p>
       </div>
     </footer>

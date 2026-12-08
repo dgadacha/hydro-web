@@ -1,6 +1,6 @@
 # Hydro Web
 
-The official website of [Hydro Engine](https://github.com/dgadacha/hydro), by Deedoo Labs: **hydroengine.dev**.
+The official website of [Hydro Engine](https://github.com/dgadacha/hydro): **hydroengine.dev**.
 
 Making games should be simple.
 
@@ -42,4 +42,4 @@ Before going live, `pnpm --filter website check:release` must find no text still
 
 ## License
 
-The code of this site is under the MIT License. The Hydro name and logo belong to Deedoo Labs and are not covered by it.
+The code of this site is under the MIT License (see `LICENSE`). The Hydro name and logo are not covered by it.

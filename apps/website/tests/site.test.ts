@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { chooseLocale, switchLocalePath } from "../lib/i18n.ts";
 import {
+  brandProblems,
   frenchTypographyProblems,
   glossaryProblems,
   releaseProblems,
@@ -52,6 +53,12 @@ test("a name the glossary replaced is refused, as a whole word with its case", (
   assert.ok(!wordIn("Layer", "Multilayered"));
 });
 
+test("no text names Deedoo Labs, not even the legal notice", () => {
+  assert.equal(brandProblems({ en: { legal: { a: "Hydro, publisher." } } }).length, 0);
+  assert.equal(brandProblems({ en: { legal: { a: "Deedoo Labs, publisher." } } }).length, 1);
+  assert.equal(brandProblems({ en: { footer: { by: "Hydro Engine by Deedoo Labs" } } }).length, 1);
+});
+
 test("a legal text still to complete blocks a release only", () => {
   assert.equal(releaseProblems({ en: { a: "Address: TO COMPLETE." } }).length, 1);
   assert.equal(releaseProblems({ fr: { a: "Adresse : À COMPLÉTER." } }).length, 1);
@@ -63,4 +70,5 @@ test("the site's own texts pass the checks that need no glossary", () => {
   const fr = JSON.parse(readFileSync(new URL("../messages/fr.json", import.meta.url), "utf8"));
   assert.deepEqual(shapeProblems(en, fr), []);
   assert.deepEqual(frenchTypographyProblems(fr), []);
+  assert.deepEqual(brandProblems({ en, fr }), []);
 });

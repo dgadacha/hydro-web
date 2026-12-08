@@ -90,7 +90,7 @@
   },
   "claude": {
     "title": "Built with Claude Code",
-    "text": "At Deedoo Labs, people set the vision, make the decisions and check each step. Claude Code helps write the code. Every change goes through automatic tests before it is kept."
+    "text": "The people behind Hydro set the vision, make the decisions and check each step. Claude Code helps write the code. Every change goes through automatic tests before it is kept."
   },
   "roadmap": {
     "title": "Where Hydro is today",
@@ -143,7 +143,7 @@
   },
   "footer": {
     "tagline": "Free. Native. Open Source.",
-    "by": "Hydro Engine by Deedoo Labs",
+    "by": "Hydro Engine",
     "contact": "Contact",
     "follow": "Follow",
     "about": "About",
@@ -157,7 +157,7 @@
       {
         "title": "Publisher",
         "lines": [
-          "Deedoo Labs, TO COMPLETE: legal form, registration number and address.",
+          "Hydro. TO COMPLETE: the name of the person or company that publishes the site, its legal form, registration number and address.",
           "Director of publication: TO COMPLETE.",
           "Contact: hydroengine.dev@gmail.com"
         ]
@@ -172,7 +172,7 @@
         "title": "Intellectual property",
         "lines": [
           "The engine, the editor and the templates are under the MIT License.",
-          "The Hydro name and logo belong to Deedoo Labs and are not covered by that license."
+          "The Hydro name and logo are not covered by that license."
         ]
       }
     ]
