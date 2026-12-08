@@ -1,0 +1,210 @@
+{
+  "meta": {
+    "title": "Hydro Engine — Créer des jeux devrait être simple",
+    "description": "Un moteur de jeu gratuit, natif et open source pour macOS, avec un éditeur écrit pour celles et ceux qui n’ont jamais codé. En cours de développement.",
+    "legalTitle": "Mentions légales",
+    "privacyTitle": "Confidentialité",
+    "notFoundTitle": "Page introuvable"
+  },
+  "nav": {
+    "label": "Principal",
+    "skip": "Aller au contenu",
+    "home": "Hydro Engine, accueil",
+    "why": "Pourquoi Hydro",
+    "create": "Créer",
+    "roadmap": "Feuille de route",
+    "faq": "Questions",
+    "docs": "Documentation",
+    "github": "GitHub",
+    "language": "Langue",
+    "theme": "Apparence",
+    "themeSystem": "Auto",
+    "themeLight": "Clair",
+    "themeDark": "Sombre"
+  },
+  "hero": {
+    "badge": "En cours de développement",
+    "title": "Créer des jeux devrait être simple.",
+    "lead": "Un moteur de jeu gratuit, natif et open source pour macOS. Pensé pour rendre la création de jeux plus intuitive.",
+    "stack": "Moteur en Rust, éditeur en Swift, développé avec Claude Code.",
+    "follow": "Suivre le développement",
+    "github": "Voir sur GitHub"
+  },
+  "why": {
+    "title": "Pourquoi Hydro",
+    "items": [
+      {
+        "title": "Gratuit, pour de bon",
+        "text": "Licence MIT. Ni royalties, ni compte, ni abonnement pour créer un jeu ou le publier."
+      },
+      {
+        "title": "Natif sur Mac",
+        "text": "Hydro Studio est une vraie app macOS. Ses menus, ses raccourcis et ses fenêtres marchent comme le reste de votre Mac."
+      },
+      {
+        "title": "Des mots simples",
+        "text": "Studio dit ce que les choses font dans votre jeu, avec des mots que vous connaissez déjà, en français et en anglais."
+      },
+      {
+        "title": "Open source",
+        "text": "Le moteur, l’éditeur et les modèles de projet sont sur GitHub. Lisez le code et suivez chaque changement."
+      }
+    ]
+  },
+  "create": {
+    "title": "Créer un jeu, simplement",
+    "lead": "Aucun code à écrire. Vous placez des objets, vous leur donnez des comportements et vous écrivez des règles qui se lisent comme des phrases.",
+    "rule": {
+      "label": "Une règle de Hydro Logic",
+      "when": "Quand",
+      "whenText": "quelque chose entre dans la zone",
+      "if": "Si",
+      "ifText": "qui est entré a l’étiquette « Player »",
+      "then": "Alors",
+      "thenText": "ajouter 1 au Score"
+    },
+    "items": [
+      {
+        "title": "Des comportements",
+        "text": "Donnez à un objet ce dont il a besoin : un Score, un Minuteur ou un personnage à diriger. Chacun a quelques réglages clairs."
+      },
+      {
+        "title": "Des règles lisibles",
+        "text": "Hydro Logic exécute chaque règle de la même façon quand vous appuyez sur Jouer et dans le jeu exporté."
+      },
+      {
+        "title": "Des objets réutilisables",
+        "text": "Enregistrez un objet avec tout ce qu’il contient, puis replacez-le ou faites-en des copies pendant le jeu."
+      },
+      {
+        "title": "Jouer, puis exporter",
+        "text": "Appuyez sur Jouer pour essayer votre jeu dans l’éditeur, puis exportez-le en app Mac autonome."
+      }
+    ]
+  },
+  "studio": {
+    "title": "Hydro Studio",
+    "lead": "Les objets à gauche, votre jeu au centre, les réglages à droite : la disposition que vous attendez d’une app de création.",
+    "alt": "Hydro Studio avec un niveau de jeu à la première personne : la liste des objets, la vue 3D et l’inspecteur.",
+    "caption": "Hydro Studio en décembre 2026, en cours de développement."
+  },
+  "claude": {
+    "title": "Développé avec Claude Code",
+    "text": "Chez Deedoo Labs, des humains fixent la vision, prennent les décisions et vérifient chaque étape. Claude Code aide à écrire le code. Chaque changement passe des tests automatiques avant d’être gardé."
+  },
+  "roadmap": {
+    "title": "Où en est Hydro",
+    "lead": "Il n’y a pas encore de version publique. Voici ce qui est construit, ce qui est en cours et ce qui vient ensuite, sans date tant qu’elle n’est pas sûre.",
+    "built": "Construit",
+    "building": "En cours",
+    "planned": "Prévu",
+    "builtItems": [
+      "Hydro Studio pour macOS, avec des projets de départ : 3D vide et Première personne",
+      "Hydro Logic : des règles qui s’exécutent dans Jouer et dans un jeu exporté",
+      "Des objets réutilisables, placés dans la scène ou copiés pendant le jeu",
+      "L’export en app Mac autonome"
+    ],
+    "buildingItems": [
+      "Écrire les règles dans Studio, en phrases à trous",
+      "Studio en mots simples, en français et en anglais"
+    ],
+    "plannedItems": [
+      "Des objets réutilisables qui restent liés à leur original",
+      "Des kits à ajouter à un projet",
+      "Lumières, matériaux, son et interface à l’écran",
+      "Un jeu de démonstration à la première personne, fait entièrement dans Studio",
+      "Hydro Store, pour des kits facultatifs"
+    ]
+  },
+  "faq": {
+    "title": "Questions",
+    "items": [
+      {
+        "q": "Combien coûte Hydro ?",
+        "a": "Rien. Le moteur et l’éditeur sont gratuits, sous licence MIT, sans royalties sur vos jeux."
+      },
+      {
+        "q": "Puis-je le télécharger ?",
+        "a": "Pas encore : Hydro est en développement et n’a pas de version publique. Les développeurs peuvent déjà le compiler depuis le code source sur GitHub."
+      },
+      {
+        "q": "Sur quels ordinateurs fonctionne-t-il ?",
+        "a": "Hydro Studio fonctionne sur les Mac avec puce Apple et macOS 14 ou plus récent. Aucun autre système n’est annoncé."
+      },
+      {
+        "q": "Faut-il savoir programmer ?",
+        "a": "Non. Vous créez un jeu avec des objets, des comportements et des règles écrites en phrases."
+      },
+      {
+        "q": "Faut-il un compte ou une connexion internet ?",
+        "a": "Aucun compte. Hydro fonctionne hors ligne ; seule la création facultative de modèles 3D à partir d’une description utilise un service en ligne, Meshy, avec votre propre compte."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Free. Native. Open Source.",
+    "by": "Hydro Engine par Deedoo Labs",
+    "contact": "Contact",
+    "follow": "Suivre",
+    "about": "À propos",
+    "legal": "Mentions légales",
+    "privacy": "Confidentialité",
+    "notAffiliated": "Hydro n’est affilié ni à Apple ni à Anthropic."
+  },
+  "legal": {
+    "title": "Mentions légales",
+    "sections": [
+      {
+        "title": "Éditeur",
+        "lines": [
+          "Deedoo Labs, À COMPLÉTER : forme juridique, numéro d’immatriculation et adresse.",
+          "Directeur de la publication : À COMPLÉTER.",
+          "Contact : hydroengine.dev@gmail.com"
+        ]
+      },
+      {
+        "title": "Hébergement",
+        "lines": [
+          "Vercel Inc., États-Unis (vercel.com). Adresse : À COMPLÉTER."
+        ]
+      },
+      {
+        "title": "Propriété intellectuelle",
+        "lines": [
+          "Le moteur, l’éditeur et les modèles de projet sont sous licence MIT.",
+          "Le nom et le logo Hydro appartiennent à Deedoo Labs et ne sont pas couverts par cette licence."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Confidentialité",
+    "sections": [
+      {
+        "title": "Ce que ce site garde",
+        "lines": [
+          "Ni compte, ni formulaire, ni publicité, ni mesure d’audience.",
+          "Un seul cookie, hydro-lang, retient la langue que vous avez choisie, pendant un an.",
+          "Votre choix d’apparence reste dans votre navigateur et ne nous est jamais envoyé."
+        ]
+      },
+      {
+        "title": "Hébergement",
+        "lines": [
+          "Notre hébergeur, Vercel, traite les données techniques nécessaires pour servir les pages, comme les adresses IP, pour leur sécurité."
+        ]
+      },
+      {
+        "title": "Questions",
+        "lines": [
+          "Écrivez à hydroengine.dev@gmail.com."
+        ]
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Cette page n’existe pas.",
+    "text": "L’adresse est peut-être fausse, ou la page a changé de place.",
+    "home": "Retour à l’accueil"
+  }
+}

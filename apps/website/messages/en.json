@@ -1,0 +1,210 @@
+{
+  "meta": {
+    "title": "Hydro Engine — Making games should be simple",
+    "description": "A free, native and open-source game engine for macOS, with an editor written for people who have never coded. Currently in development.",
+    "legalTitle": "Legal notice",
+    "privacyTitle": "Privacy",
+    "notFoundTitle": "Page not found"
+  },
+  "nav": {
+    "label": "Main",
+    "skip": "Skip to content",
+    "home": "Hydro Engine, home",
+    "why": "Why Hydro",
+    "create": "Create",
+    "roadmap": "Roadmap",
+    "faq": "FAQ",
+    "docs": "Docs",
+    "github": "GitHub",
+    "language": "Language",
+    "theme": "Appearance",
+    "themeSystem": "Auto",
+    "themeLight": "Light",
+    "themeDark": "Dark"
+  },
+  "hero": {
+    "badge": "Currently in development",
+    "title": "Making games should be simple.",
+    "lead": "A free, native, open-source game engine for macOS. Designed to make game creation more intuitive.",
+    "stack": "Engine in Rust, editor in Swift, built with Claude Code.",
+    "follow": "Follow development",
+    "github": "View on GitHub"
+  },
+  "why": {
+    "title": "Why Hydro",
+    "items": [
+      {
+        "title": "Free, for good",
+        "text": "MIT license. No royalties, no account and no subscription to make a game or to ship it."
+      },
+      {
+        "title": "Native on the Mac",
+        "text": "Hydro Studio is a real macOS app. Its menus, shortcuts and windows work like the rest of your Mac."
+      },
+      {
+        "title": "Plain words",
+        "text": "Studio says what things do in your game, in words you already know, in English and in French."
+      },
+      {
+        "title": "Open source",
+        "text": "The engine, the editor and the templates are on GitHub. Read the code and follow every change."
+      }
+    ]
+  },
+  "create": {
+    "title": "Make a game the simple way",
+    "lead": "No code to write. You place objects, give them behaviors and write rules that read like sentences.",
+    "rule": {
+      "label": "A rule in Hydro Logic",
+      "when": "When",
+      "whenText": "something enters the zone",
+      "if": "If",
+      "ifText": "who entered has the tag “Player”",
+      "then": "Then",
+      "thenText": "add 1 to the Score"
+    },
+    "items": [
+      {
+        "title": "Behaviors",
+        "text": "Give an object what it needs, such as a Score, a Timer or a character to control. Each one has a few clear settings."
+      },
+      {
+        "title": "Rules you can read",
+        "text": "Hydro Logic runs each rule the same way when you press Play and in the game you export."
+      },
+      {
+        "title": "Reusable objects",
+        "text": "Save an object with everything inside it, then place it again or make copies while the game runs."
+      },
+      {
+        "title": "Play, then export",
+        "text": "Press Play to try your game in the editor, then export it as a standalone Mac app."
+      }
+    ]
+  },
+  "studio": {
+    "title": "Hydro Studio",
+    "lead": "Objects on the left, your game in the middle, settings on the right: the layout you expect from a creative app.",
+    "alt": "Hydro Studio with a level of a first-person game: the list of objects, the 3D view and the inspector.",
+    "caption": "Hydro Studio in December 2026, in development."
+  },
+  "claude": {
+    "title": "Built with Claude Code",
+    "text": "At Deedoo Labs, people set the vision, make the decisions and check each step. Claude Code helps write the code. Every change goes through automatic tests before it is kept."
+  },
+  "roadmap": {
+    "title": "Where Hydro is today",
+    "lead": "There is no public version yet. Here is what is built, what is being built and what comes next, without dates until they are sure.",
+    "built": "Built",
+    "building": "In progress",
+    "planned": "Planned",
+    "builtItems": [
+      "Hydro Studio for macOS, with starter projects: Empty 3D and First Person",
+      "Hydro Logic: rules that run in Play and in an exported game",
+      "Reusable objects, placed in the scene or copied during the game",
+      "Export as a standalone Mac app"
+    ],
+    "buildingItems": [
+      "Writing rules in Studio as sentences with blanks",
+      "Studio in plain words, in English and in French"
+    ],
+    "plannedItems": [
+      "Reusable objects that stay linked to their original",
+      "Kits to add to a project",
+      "Lights, materials, sound and on-screen interface",
+      "A first-person demo game made entirely in Studio",
+      "Hydro Store, for optional kits"
+    ]
+  },
+  "faq": {
+    "title": "Questions",
+    "items": [
+      {
+        "q": "How much does Hydro cost?",
+        "a": "Nothing. The engine and the editor are free, under the MIT license, with no royalties on your games."
+      },
+      {
+        "q": "Can I download it?",
+        "a": "Not yet: Hydro is in development and has no public version. Developers can already build it from the source code on GitHub."
+      },
+      {
+        "q": "Which computers does it run on?",
+        "a": "Hydro Studio runs on Macs with Apple silicon and macOS 14 or later. No other system is announced."
+      },
+      {
+        "q": "Do I need to know how to code?",
+        "a": "No. You make a game with objects, behaviors and rules written as sentences."
+      },
+      {
+        "q": "Do I need an account or an internet connection?",
+        "a": "No account. Hydro works offline; only the optional making of 3D models from a description uses an online service, Meshy, with your own account."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Free. Native. Open Source.",
+    "by": "Hydro Engine by Deedoo Labs",
+    "contact": "Contact",
+    "follow": "Follow",
+    "about": "About",
+    "legal": "Legal notice",
+    "privacy": "Privacy",
+    "notAffiliated": "Hydro is not affiliated with Apple or Anthropic."
+  },
+  "legal": {
+    "title": "Legal notice",
+    "sections": [
+      {
+        "title": "Publisher",
+        "lines": [
+          "Deedoo Labs, TO COMPLETE: legal form, registration number and address.",
+          "Director of publication: TO COMPLETE.",
+          "Contact: hydroengine.dev@gmail.com"
+        ]
+      },
+      {
+        "title": "Hosting",
+        "lines": [
+          "Vercel Inc., United States (vercel.com). Address: TO COMPLETE."
+        ]
+      },
+      {
+        "title": "Intellectual property",
+        "lines": [
+          "The engine, the editor and the templates are under the MIT License.",
+          "The Hydro name and logo belong to Deedoo Labs and are not covered by that license."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Privacy",
+    "sections": [
+      {
+        "title": "What this site keeps",
+        "lines": [
+          "No account, no form, no advertising and no audience measurement.",
+          "One cookie, hydro-lang, remembers the language you chose, for one year.",
+          "Your choice of appearance stays in your browser and is never sent to us."
+        ]
+      },
+      {
+        "title": "Hosting",
+        "lines": [
+          "Our host, Vercel, handles the technical data needed to deliver the pages, such as IP addresses, for their security."
+        ]
+      },
+      {
+        "title": "Questions",
+        "lines": [
+          "Write to hydroengine.dev@gmail.com."
+        ]
+      }
+    ]
+  },
+  "notFound": {
+    "title": "This page does not exist.",
+    "text": "The address may be wrong, or the page has moved.",
+    "home": "Back to the home page"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "hydro-web",
+  "private": true,
+  "packageManager": "pnpm@10.18.0",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "pnpm --filter website dev",
+    "build": "pnpm --filter website build",
+    "check": "pnpm --filter website check",
+    "test": "pnpm --filter website test",
+    "lint": "pnpm --filter website lint"
+  }
+}
